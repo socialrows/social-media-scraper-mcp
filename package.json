@@ -1,0 +1,51 @@
+{
+  "name": "socialrows-social-media-scraper-mcp",
+  "version": "1.0.2",
+  "mcpName": "com.socialrows/social-media-scraper-mcp",
+  "description": "Social Media Scraper MCP Server. Get Instagram, TikTok, YouTube, X, Facebook, Reddit and LinkedIn data in Claude, Codex or Cursor.",
+  "keywords": [
+    "social media scraper",
+    "social media mcp",
+    "social media api",
+    "instagram scraper",
+    "tiktok scraper",
+    "youtube scraper",
+    "twitter scraper",
+    "reddit scraper",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude",
+    "claude-code",
+    "codex",
+    "cursor"
+  ],
+  "homepage": "https://socialrows.com/mcp",
+  "bugs": {
+    "url": "https://github.com/socialrows/social-media-scraper-mcp/issues",
+    "email": "hello@socialrows.com"
+  },
+  "license": "MIT",
+  "author": "SocialRows <hello@socialrows.com> (https://socialrows.com)",
+  "bin": {
+    "socialrows-social-media-scraper-mcp": "index.js"
+  },
+  "files": [
+    "index.js",
+    "install.js",
+    "tools.json"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "socialrows": {
+    "url": "https://mcp.socialrows.com/mcp"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/socialrows/social-media-scraper-mcp.git"
+  }
+}

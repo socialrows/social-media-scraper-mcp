@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.socialrows/social-media-scraper-mcp",
+  "title": "Social Media Scraper MCP Server by SocialRows",
+  "description": "Get Instagram, TikTok, YouTube, X, Facebook, Reddit and LinkedIn data in Claude, Codex or Cursor.",
+  "version": "1.0.2",
+  "websiteUrl": "https://socialrows.com/mcp",
+  "icons": [
+    {
+      "src": "https://socialrows.com/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.socialrows.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "socialrows-social-media-scraper-mcp",
+      "version": "1.0.2",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "SOCIALROWS_API_KEY",
+          "description": "Your key from socialrows.com/dashboard/api-keys. 100 requests are free.",
+          "format": "string",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
